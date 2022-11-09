@@ -40,6 +40,7 @@ Base by. [Gitmoji](https://gitmoji.dev/)
 // 자주 사용 예정 깃모지 모음
 ✨ = :sparkles: // 새로운 기능이 추가되었을 때
 💄 = :lipstick: // UI, 스타일링 관련 작업일 때
+🌱 = :seedling: // API, HTTP Client 관련 시드 작업일 때
 🔨 = :hammer: // 코드를 리팩토링 할 때
 🎨 = :art: // 코드의 형식 / 구조를 개선 할 때
 🐛 = :bug: // 버그를 발견했을 때
