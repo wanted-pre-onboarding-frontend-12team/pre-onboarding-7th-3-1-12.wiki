@@ -116,7 +116,26 @@ const debouncedKeyword = useDebounce(keyword, 500);
 <img width="643" alt="스크린샷 2022-11-11 오전 2 39 43" src="https://user-images.githubusercontent.com/108744804/201167655-15ca958b-11aa-4297-a705-3c6a72dd2c6b.png">
 
 
-- [ ] 키보드만으로 추천 검색어들로 이동 가능하도록 구현
+- [x] 키보드만으로 추천 검색어들로 이동 가능하도록 구현
+ ```tsx
+const keyHandler = (e: React.KeyboardEvent<HTMLInputElement>) => {
+  if (cacheData) {
+    const { key } = e;
+
+	switch (key) {
+	  case 'ArrowDown':
+		setFocusIndex((prev) => (prev + 1) % cacheData.length);
+		break;
+	  case 'ArrowUp':
+		setFocusIndex((prev) => (prev - 1 + cacheData.length) % cacheData.length);
+		break;
+	  case 'Escape':
+		setFocusIndex(-1);
+		break;
+		}
+	}
+};
+```
 
 
 - [x] 검색 사이트 UI 구현
