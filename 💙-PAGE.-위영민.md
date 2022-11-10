@@ -1,4 +1,16 @@
-Hello :)
+# DEV BOOK (Writer. 영민)
+
+
+## 문제 해결할 때 참고한 레퍼런스 모음
+
++ [input 요소 커서, ArrowUp or ArrowDown Keydown 발생 시, 각각 맨 왼쪽/오른쪽으로 이동하는 현상 막기](https://stackoverflow.com/questions/8108215/stop-cursor-movement-when-using-up-and-down-arrow)
+
++ [AutoComplete UI, ArrowUp or ArrowDown Keydown 으로 이동 기능 - 참고 1](https://velog.io/@gbwlxhd97/%EA%B2%80%EC%83%89%EC%96%B4-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%BB%A8%ED%8A%B8%EB%A1%A4-withreact)
+
++ [AutoComplete UI, ArrowUp or ArrowDown Keydown 으로 이동 기능 - 참고 2](https://p-iknow.netlify.app/project/lib/auto-complete)
+
++ [Debounce, Throttle 구현 By 타입스크립트](https://velog.io/@ansrjsdn/TypeScript%EC%97%90%EC%84%9C-useDebounce-useThrottle-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+
 
 
 
