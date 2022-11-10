@@ -2,6 +2,51 @@ Hello :)
 
 
 
+## 기존 개발 방식에 새롭게 시도된 것
+
+### ESLint Rule 상황에 따라 디테일 하게
+
+`no-console` [레퍼런스](https://eslint.org/docs/latest/rules/no-console#options)
+
++ 변경 전
+
+```json
+{
+    "no-console" : "error" 
+}
+```
+
++ 변경 후
+
+```json
+{
+    "no-console": ["error", { "allow": ["info", "warn", "error"] }]  // info, warn, error 에 대한 console 은 허가
+}
+```
+
+`no-unused-vars` [레퍼런스](https://eslint.org/docs/latest/rules/no-unused-vars#args)
+
++ 변경 전
+
+```json
+{
+    "no-unused-vars" : "error",  
+}
+```
+
++ 변경 후
+
+```json
+{
+    "no-unused-vars": ["error", { "args": "none" }],  // 자식 컴포넌트에서 props 에 대해 선언한 타입 중, 파라미터를 필요로 하지만 사용하지 않는 변수에 대한 에러를 off
+}
+```
+
+
+
+
+
+
 
 
 ## 과제하면서 알게된 아하모멘트
