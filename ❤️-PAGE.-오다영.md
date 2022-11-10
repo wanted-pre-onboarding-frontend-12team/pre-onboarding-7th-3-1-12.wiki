@@ -27,7 +27,7 @@
 
 ```tsx
 const onKeyDown = (e: React.KeyboardEvent<HTMLElement>) => {
-		const { key } = e;
+  const { key } = e;
 		switch (key) {
 			case 'ArrowDown':
 				setFocusIndex((prev) => (prev + 1) % relatedWordList.length);
